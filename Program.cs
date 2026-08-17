@@ -139,16 +139,14 @@ namespace BST_Nombre_Apellido
             {
                 Console.Clear();
 
-                Console.WriteLine("==================================");
                 Console.WriteLine("       ARBOL BINARIO DE BUSQUEDA");
-                Console.WriteLine("==================================");
                 Console.WriteLine("1. Insertar nodo");
                 Console.WriteLine("2. Buscar nodo");
-                Console.WriteLine("3. Mostrar recorrido Inorden");
-                Console.WriteLine("4. Mostrar recorrido Preorden");
-                Console.WriteLine("5. Mostrar recorrido Postorden");
+                Console.WriteLine("3. recorrido Inorden");
+                Console.WriteLine("4. recorrido Preorden");
+                Console.WriteLine("5. recorrido Postorden");
                 Console.WriteLine("6. Salir");
-                Console.WriteLine("==================================");
+ 
                 Console.Write("Seleccione una opcion: ");
 
                 if (!int.TryParse(Console.ReadLine(), out opcion))
@@ -164,7 +162,7 @@ namespace BST_Nombre_Apellido
                 switch (opcion)
                 {
                     case 1:
-                        Console.Write("Ingrese el numero que desea insertar: ");
+                        Console.Write("Ingrese el nodo que desea insertar: ");
 
                         if (int.TryParse(Console.ReadLine(), out int numero))
                         {
@@ -172,14 +170,14 @@ namespace BST_Nombre_Apellido
                         }
                         else
                         {
-                            Console.WriteLine("El valor ingresado no es un numero entero.");
+                            Console.WriteLine("El valor ingresado no es un numero valido.");
                         }
 
                         Pausar();
                         break;
 
                     case 2:
-                        Console.Write("Ingrese el numero que desea buscar: ");
+                        Console.Write("Ingrese el nodo que desea buscar: ");
 
                         if (int.TryParse(Console.ReadLine(), out int buscar))
                         {
@@ -226,7 +224,7 @@ namespace BST_Nombre_Apellido
                         break;
 
                     default:
-                        Console.WriteLine("La opcion seleccionada no existe.");
+                        Console.WriteLine("Esta opcion no existe.");
                         Pausar();
                         break;
                 }
@@ -237,7 +235,7 @@ namespace BST_Nombre_Apellido
         static void Pausar()
         {
             Console.WriteLine();
-            Console.WriteLine("Presione ENTER para regresar al menu...");
+            Console.WriteLine("Presione ENTER para regresar al menu");
             Console.ReadLine();
         }
     }
